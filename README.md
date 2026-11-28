@@ -6,7 +6,7 @@
 
 ### About Me
 
-I'm a Master's student in **Computer Science at Northeastern University**, interested in building backend systems that are reliable under real-world conditions—not just systems that work on the happy path.
+I'm a Master's student in **Computer Science at Northeastern University**, interested in building backend systems that are reliable under real-world conditions not just systems that work on the happy path.
 
 I've developed production software using **Python, Django, PostgreSQL, and REST APIs** during my internship at Lemon Technologies, including financial workflow automation and audit-processing tools. Outside of work, I explore **Java/Spring Boot, API design, concurrency, database integrity, caching, automated testing, and distributed-system tradeoffs** through hands-on projects.
 
